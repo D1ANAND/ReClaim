@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/config.json
+data/collectors.json
+data/reports.json
+data/proposals.json
+data/listings.json
