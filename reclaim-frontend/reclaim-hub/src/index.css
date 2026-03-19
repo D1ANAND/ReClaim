@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 230 33% 5%;
+    --foreground: 0 0% 100%;
+    --card: 230 33% 7%;
+    --card-foreground: 0 0% 100%;
+    --popover: 230 33% 7%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 152 100% 50%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 192 100% 50%;
+    --secondary-foreground: 0 0% 0%;
+    --muted: 213 18% 20%;
+    --muted-foreground: 210 18% 61%;
+    --accent: 192 100% 50%;
+    --accent-foreground: 0 0% 0%;
+    --destructive: 348 100% 65%;
+    --destructive-foreground: 0 0% 100%;
+    --warning: 32 100% 64%;
+    --border: 152 100% 50% / 0.15;
+    --input: 152 100% 50% / 0.15;
+    --ring: 152 100% 50%;
+    --radius: 1.25rem;
+
+    --sidebar-background: 230 33% 5%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 152 100% 50%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 230 33% 10%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 152 100% 50% / 0.15;
+    --sidebar-ring: 152 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(0, 255, 136, 0.15);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 40px rgba(0, 255, 136, 0.05);
+    transition: all 0.3s ease;
+  }
+  .glass-card:hover {
+    border-color: rgba(0, 255, 136, 0.4);
+    box-shadow: 0 0 60px rgba(0, 255, 136, 0.12);
+  }
+  .btn-primary {
+    @apply font-bold;
+    background: #00ff88;
+    color: #000000;
+    border-radius: 12px;
+    padding: 12px 28px;
+    transition: all 0.3s ease;
+  }
+  .btn-primary:hover {
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+    transform: translateY(-1px);
+  }
+  .btn-secondary {
+    @apply font-bold;
+    background: transparent;
+    border: 1px solid #00ff88;
+    color: #00ff88;
+    border-radius: 12px;
+    padding: 12px 28px;
+    transition: all 0.3s ease;
+  }
+  .btn-secondary:hover {
+    background: rgba(0, 255, 136, 0.1);
+  }
+  .btn-danger {
+    @apply font-bold;
+    background: transparent;
+    border: 1px solid #ff4d6d;
+    color: #ff4d6d;
+    border-radius: 12px;
+    padding: 12px 28px;
+    transition: all 0.3s ease;
+  }
+  .btn-danger:hover {
+    background: rgba(255, 77, 109, 0.1);
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, #00ff88, #00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .navbar-blur {
+    background: rgba(8, 8, 16, 0.9);
+    backdrop-filter: blur(20px);
+  }
+}
+
+/* Animated grid background */
+.grid-bg {
+  background-image: 
+    linear-gradient(rgba(0, 255, 136, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 136, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.02);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 136, 0.2);
+  border-radius: 3px;
+}
