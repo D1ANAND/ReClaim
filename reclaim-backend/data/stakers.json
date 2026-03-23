@@ -1,0 +1,28 @@
+[
+  {
+    "id": "6a2bf789-32ca-49b6-90a7-fc0ebe5c7953",
+    "collectorId": "1e083331-421e-4353-9202-a7efc21d3e0e",
+    "collectorAccountId": "0.0.5897665",
+    "stakedAmount": 10,
+    "stakedAt": "2026-03-24T01:18:56.245Z",
+    "isActive": false,
+    "totalReviews": 0,
+    "correctReviews": 0,
+    "accuracyRate": 0,
+    "totalRewardsEarned": 0,
+    "totalSlashed": 0
+  },
+  {
+    "id": "7c887f95-9991-475f-8e90-5f63b58e0307",
+    "collectorId": "f669a3c1-b15f-4cbe-915c-efff6a443678",
+    "collectorAccountId": "0.0.5897665",
+    "stakedAmount": 10,
+    "stakedAt": "2026-03-24T01:56:15.516Z",
+    "isActive": true,
+    "totalReviews": 1,
+    "correctReviews": 1,
+    "accuracyRate": 1,
+    "totalRewardsEarned": 0,
+    "totalSlashed": 0
+  }
+]
